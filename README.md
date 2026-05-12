@@ -3,7 +3,7 @@
 I am an Electrical Engineering & Computer Sciences (EECS) student and Robot Operations Specialist. I specialize in the intersection of hardware reliability, autonomous systems, and physics-based simulations.
 
 ### 🚀 Currently...
-*   **Robot Operations @ Physical Intelligence (Pi):** Managing and scaling operations for a fleet of 25+ generalist robots using Vision-Language-Action (VLA) models.
+*   **Robot Operations @ Physical Intelligence (Pi):** training and evaluating frontier robotic models on a fleet of 25+ generalist robots. 
 
 
 ### 🛠️ Technical Spotlight
